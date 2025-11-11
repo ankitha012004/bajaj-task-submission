@@ -1,7 +1,6 @@
 package com.example.bajaj_task;
 
 public class AppRunner {
-    package com.example.bajajtask;
 
 // Import the DTO classes you need
 import com.example.bajajtask.dto.WebhookRequest;
